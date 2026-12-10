@@ -1,6 +1,6 @@
 {
   "name": "react-remove-scroll-bar",
-  "version": "2.3.7",
+  "version": "2.3.9",
   "description": "Removes body scroll without content _shake_",
   "main": "dist/es5/index.js",
   "jsnext:main": "dist/es2015/index.js",
@@ -55,7 +55,7 @@
   ],
   "repository": "https://github.com/theKashey/react-remove-scroll-bar",
   "dependencies": {
-    "react-style-singleton": "^2.2.1",
+    "react-style-singleton": "^2.2.2",
     "tslib": "^2.0.0"
   },
   "module:es2019": "dist/es2019/index.js",

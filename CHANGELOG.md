@@ -1,3 +1,10 @@
+## [2.3.9](https://github.com/theKashey/react-remove-scroll-bar/compare/v2.3.7...v2.3.9) (2026-12-10)
+
+### Chores
+
+* ship the MIT `LICENSE` file in the published package ([#76](https://github.com/theKashey/react-remove-scroll-bar/pull/76), [#96](https://github.com/theKashey/react-remove-scroll-bar/issues/96), [#98](https://github.com/theKashey/react-remove-scroll-bar/issues/98))
+* require `react-style-singleton@^2.2.2` (as already published in 2.3.8)
+
 ## [2.3.6](https://github.com/theKashey/react-remove-scroll-bar/compare/v2.3.5...v2.3.6) (2024-03-14)
 
 ### Bug Fixes
